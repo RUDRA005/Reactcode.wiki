@@ -102,3 +102,20 @@ The @WebServlet annotation is used to define the URL pattern for the servlet. In
 The initParams attribute of the @WebServlet annotation is used to define initialization parameters for the servlet. In this case, there is one initialization parameter named "message2" with the value "Initialization form annotation".
 
 The @WebInitParam annotation is used to define the details of the initialization parameter. In this case, the name of the parameter is "message2", its value is "Initialization form annotation", and its description is "Initialization form annotation description".
+
+
+
+Example 👎 
+The code you posted is an example of a Java Servlet that extends the HttpServlet class and handles HTTP requests. The servlet is defined with the @WebServlet annotation and an initialization parameter is added using the @WebInitParam annotation.
+
+Here's an example of how this servlet could be used:
+
+A client sends an HTTP GET request to the URL "/Demo2".
+
+The servlet container maps the URL to the Demo2 servlet and calls its doGet method.
+
+The doGet method retrieves the servlet's ServletConfig object and retrieves the value of the "message2" initialization parameter.
+
+The value of the "message2" parameter is written to the HTTP response using response.getWriter().print(message2).
+
+The HTTP response is sent back to the client with the value of the "message2" parameter in the body.
