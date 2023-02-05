@@ -93,7 +93,7 @@ Explain this code 👎
 		urlPatterns = { "/Demo2" }, 
 		initParams = { 
 				@WebInitParam(name = "message2", value = "Initialization form annotation", description = "Initialization form annotation description")
-
+		})
 Ans:- 
 *This part of the code specifies the configuration of the servlet using annotations.
 
